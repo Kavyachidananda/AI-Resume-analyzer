@@ -1,9 +1,9 @@
 # AI Resume Analyzer
 
-## 📌 Project Overview
+ Project Overview
 AI Resume Analyzer is a web application that uses Artificial Intelligence and Natural Language Processing (NLP) to analyze resumes. It evaluates resume content, identifies important skills, provides ATS (Applicant Tracking System) compatibility scores, and offers personalized suggestions to improve the chances of getting shortlisted for jobs.
 
-## 🚀 Features
+ Features
 - Upload resumes in PDF format
 - Extract text from resumes
 - Analyze technical and soft skills
@@ -12,7 +12,7 @@ AI Resume Analyzer is a web application that uses Artificial Intelligence and Na
 - Provide resume improvement suggestions
 - Simple and user-friendly interface
 
-## 🛠️ Technologies Used
+ Technologies Used
 - Python
 - Flask
 - HTML
@@ -22,7 +22,7 @@ AI Resume Analyzer is a web application that uses Artificial Intelligence and Na
 - NLP
 - Git & GitHub
 
-## 📂 Project Structure
+ Project Structure
 ```
 AI-Resume-Analyzer/
 │── app.py
@@ -34,7 +34,7 @@ AI-Resume-Analyzer/
 │── model/
 ```
 
-## ⚙️ Installation
+ Installation
 1. Clone the repository:
 ```
 git clone https://github.com/yourusername/AI-Resume-Analyzer.git
@@ -55,13 +55,13 @@ python app.py
 http://127.0.0.1:5000
 ```
 
-## 🎯 Future Enhancements
+ Future Enhancements
 - Job recommendation system
 - Resume ranking
 - AI-powered interview preparation
 - Multi-language resume support
 - Cloud deployment
 
-## 👩‍💻 Author
-**Kavya C R**  
+ Author
+Kavya C R
 GM University
